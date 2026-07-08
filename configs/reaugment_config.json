@@ -1,0 +1,101 @@
+{
+  "defaults": {
+    "seed": 2023,
+    "seq_len": 96,
+    "label_len": 48,
+    "pred_len": 96,
+    "few_shot_ratio": 0.2,
+    "model_zoo_size": 4,
+    "anchor_ratio": 0.5,
+    "mask_rate": 0.3,
+    "augmentation_multiplier": 3.0,
+    "forecast_epochs": 10,
+    "forecast_patience": 3,
+    "forecast_lr": 0.0001,
+    "forecast_batch_size": 32,
+    "zoo_lr": 0.0005,
+    "zoo_batch_size": 32,
+    "zoo_epochs": 5,
+    "vmae_lr": 0.0005,
+    "vmae_batch_size": 32,
+    "vmae_epochs": 10,
+    "vmae_kl_beta": 0.1,
+    "grpo_lr": 0.001,
+    "grpo_epochs": 5,
+    "grpo_group_size": 4,
+    "reward_eta": 0.01,
+    "augment_target": true
+  },
+  "datasets": {
+    "ETTh1": {
+      "config": {
+        "few_shot_train_points": 2681,
+        "d_model": 256,
+        "d_ff": 256,
+        "e_layers": 2
+      }
+    },
+    "ETTh2": {
+      "config": {
+        "few_shot_train_points": 2681,
+        "d_model": 128,
+        "d_ff": 128,
+        "e_layers": 2
+      }
+    },
+    "ETTm1": {
+      "config": {
+        "few_shot_train_points": 5751,
+        "d_model": 128,
+        "d_ff": 128,
+        "e_layers": 2
+      }
+    },
+    "ETTm2": {
+      "config": {
+        "few_shot_train_points": 5751,
+        "d_model": 128,
+        "d_ff": 128,
+        "e_layers": 2
+      }
+    },
+    "Electricity": {
+      "config": {
+        "few_shot_train_points": 5242,
+        "d_model": 512,
+        "d_ff": 512,
+        "e_layers": 3,
+        "forecast_lr": 0.0005,
+        "forecast_batch_size": 16,
+        "zoo_batch_size": 16
+      }
+    },
+    "Traffic": {
+      "config": {
+        "few_shot_train_points": 3490,
+        "d_model": 512,
+        "d_ff": 512,
+        "e_layers": 4,
+        "forecast_lr": 0.001,
+        "forecast_batch_size": 16,
+        "zoo_batch_size": 16
+      }
+    },
+    "Weather": {
+      "config": {
+        "few_shot_train_points": 5260,
+        "d_model": 512,
+        "d_ff": 512,
+        "e_layers": 3
+      }
+    },
+    "Exchange": {
+      "config": {
+        "few_shot_train_points": 1441,
+        "d_model": 128,
+        "d_ff": 128,
+        "e_layers": 2
+      }
+    }
+  }
+}
