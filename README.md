@@ -1,6 +1,6 @@
 # ReAugment
 
-Reference implementation of **ReAugment: Targeted Few-Shot Time Series Augmentation via Model Zoo-Guided Reinforcement Learning** (ICML 2026).
+Official implementation of **ReAugment: Targeted Few-Shot Time Series Augmentation via Model Zoo-Guided Reinforcement Learning** (ICML 2026).
 
 ReAugment is a targeted data augmentation framework for few-shot time series forecasting. It uses prediction-error variance across a forecasting model zoo to identify overfit-prone anchor samples, trains a Variational Masked Autoencoder (VMAE) on these anchors, and finetunes the VMAE prior with model-zoo-guided Group Relative Policy Optimization (GRPO). The generated samples are combined with the original few-shot data to train the final forecasting model.
 
